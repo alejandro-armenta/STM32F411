@@ -1,0 +1,15 @@
+it grows down
+
+------------------------- <- STACK 0
+max SRAM
+
+
+
+
+min SRAM
+---------------------------
+
+32 bits 
+
+esta seccion va en el FLASH
+
