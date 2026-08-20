@@ -16,104 +16,104 @@ LOAD stm32f411_startup.o
                 0x00000200                        __max_heap_size = 0x200
                 0x00000400                        __max_stack_size = 0x400
 
-.text           0x08000000       0xbc
+.text           0x08000000      0x1bc
                 0x08000000                        . = ALIGN (0x4)
  *(.isr_vector_table)
  .isr_vector_table
-                0x08000000       0x4c stm32f411_startup.o
+                0x08000000      0x14c stm32f411_startup.o
                 0x08000000                vector_tbl
  *(.text)
- .text          0x0800004c       0x5c main.o
-                0x0800004c                main
- .text          0x080000a8       0x12 stm32f411_startup.o
-                0x080000a8                RTC_Alarm_IRQHandler
-                0x080000a8                EXTI2_IRQHandler
-                0x080000a8                DebugMon_Handler
-                0x080000a8                SPI4_IRQHandler
-                0x080000a8                TIM1_CC_IRQHandler
-                0x080000a8                HardFault_Handler
-                0x080000a8                DMA1_Stream5_IRQHandler
-                0x080000a8                SysTick_Handler
-                0x080000a8                PVD_IRQHandler
-                0x080000a8                SDIO_IRQHandler
-                0x080000a8                TAMP_STAMP_IRQHandler
-                0x080000a8                PendSV_Handler
-                0x080000a8                NMI_Handler
-                0x080000a8                EXTI3_IRQHandler
-                0x080000a8                TIM1_UP_TIM10_IRQHandler
-                0x080000a8                I2C3_ER_IRQHandler
-                0x080000a8                EXTI0_IRQHandler
-                0x080000a8                I2C2_EV_IRQHandler
-                0x080000a8                DMA1_Stream2_IRQHandler
-                0x080000a8                FPU_IRQHandler
-                0x080000a8                EXIT15_10_IRQHandler
-                0x080000a8                UsageFault_Handler
-                0x080000a8                DMA2_Stream2_IRQHandler
-                0x080000a8                SPI1_IRQHandler
-                0x080000a8                TIM1_BRK_TIM9_IRQHandler
-                0x080000a8                DMA2_Stream3_IRQHandler
-                0x080000a8                USART6_IRQHandler
-                0x080000a8                DMA2_Stream0_IRQHandler
-                0x080000a8                TIM4_IRQHandler
-                0x080000a8                I2C1_EV_IRQHandler
-                0x080000a8                DMA1_Stream6_IRQHandler
-                0x080000a8                DMA1_Stream1_IRQHandler
-                0x080000a8                TIM3_IRQHandler
-                0x080000a8                RCC_IRQHandler
-                0x080000a8                Default_Handler
-                0x080000a8                ADC_IRQHandler
-                0x080000a8                DMA1_Stream7_IRQHandler
-                0x080000a8                SPI5_IRQHandler
-                0x080000a8                TIM5_IRQHandler
-                0x080000a8                I2C3_EV_IRQHandler
-                0x080000a8                EXTI9_5_IRQHandler
-                0x080000a8                RTC_WKUP_IRQHandler
-                0x080000a8                SPI2_IRQHandler
-                0x080000a8                MemManage_Handler
-                0x080000a8                DMA1_Stream0_IRQHandler
-                0x080000a8                SVC_Handler
-                0x080000a8                EXTI4_IRQHandler
-                0x080000a8                WWDG_IRQHandler
-                0x080000a8                TIM2_IRQHandler
-                0x080000a8                OTG_FS_WKUP_IRQHandler
-                0x080000a8                TIM1_TRG_COM_TIM11_IRQHandler
-                0x080000a8                EXTI1_IRQHandler
-                0x080000a8                USART2_IRQHandler
-                0x080000a8                I2C2_ER_IRQHandler
-                0x080000a8                DMA2_Stream1_IRQHandler
-                0x080000a8                FLASH_IRQHandler
-                0x080000a8                DMA2_Stream4_IRQHandler
-                0x080000a8                BusFault_Handler
-                0x080000a8                USART1_IRQHandler
-                0x080000a8                SPI3_IRQHandler
-                0x080000a8                DMA1_Stream4_IRQHandler
-                0x080000a8                I2C1_ER_IRQHandler
-                0x080000a8                DMA1_Stream3_IRQHandler
-                0x080000ae                Reset_Handler
+ .text          0x0800014c       0x5c main.o
+                0x0800014c                main
+ .text          0x080001a8       0x12 stm32f411_startup.o
+                0x080001a8                RTC_Alarm_IRQHandler
+                0x080001a8                EXTI2_IRQHandler
+                0x080001a8                DebugMon_Handler
+                0x080001a8                SPI4_IRQHandler
+                0x080001a8                TIM1_CC_IRQHandler
+                0x080001a8                HardFault_Handler
+                0x080001a8                DMA1_Stream5_IRQHandler
+                0x080001a8                SysTick_Handler
+                0x080001a8                PVD_IRQHandler
+                0x080001a8                SDIO_IRQHandler
+                0x080001a8                TAMP_STAMP_IRQHandler
+                0x080001a8                PendSV_Handler
+                0x080001a8                NMI_Handler
+                0x080001a8                EXTI3_IRQHandler
+                0x080001a8                TIM1_UP_TIM10_IRQHandler
+                0x080001a8                I2C3_ER_IRQHandler
+                0x080001a8                EXTI0_IRQHandler
+                0x080001a8                I2C2_EV_IRQHandler
+                0x080001a8                DMA1_Stream2_IRQHandler
+                0x080001a8                FPU_IRQHandler
+                0x080001a8                UsageFault_Handler
+                0x080001a8                DMA2_Stream2_IRQHandler
+                0x080001a8                SPI1_IRQHandler
+                0x080001a8                TIM1_BRK_TIM9_IRQHandler
+                0x080001a8                DMA2_Stream3_IRQHandler
+                0x080001a8                USART6_IRQHandler
+                0x080001a8                DMA2_Stream0_IRQHandler
+                0x080001a8                TIM4_IRQHandler
+                0x080001a8                I2C1_EV_IRQHandler
+                0x080001a8                DMA1_Stream6_IRQHandler
+                0x080001a8                DMA1_Stream1_IRQHandler
+                0x080001a8                TIM3_IRQHandler
+                0x080001a8                RCC_IRQHandler
+                0x080001a8                Default_Handler
+                0x080001a8                EXTI15_10_IRQHandler
+                0x080001a8                ADC_IRQHandler
+                0x080001a8                DMA1_Stream7_IRQHandler
+                0x080001a8                SPI5_IRQHandler
+                0x080001a8                TIM5_IRQHandler
+                0x080001a8                I2C3_EV_IRQHandler
+                0x080001a8                EXTI9_5_IRQHandler
+                0x080001a8                RTC_WKUP_IRQHandler
+                0x080001a8                SPI2_IRQHandler
+                0x080001a8                MemManage_Handler
+                0x080001a8                DMA1_Stream0_IRQHandler
+                0x080001a8                SVC_Handler
+                0x080001a8                EXTI4_IRQHandler
+                0x080001a8                WWDG_IRQHandler
+                0x080001a8                TIM2_IRQHandler
+                0x080001a8                OTG_FS_WKUP_IRQHandler
+                0x080001a8                TIM1_TRG_COM_TIM11_IRQHandler
+                0x080001a8                EXTI1_IRQHandler
+                0x080001a8                USART2_IRQHandler
+                0x080001a8                I2C2_ER_IRQHandler
+                0x080001a8                DMA2_Stream1_IRQHandler
+                0x080001a8                FLASH_IRQHandler
+                0x080001a8                DMA2_Stream4_IRQHandler
+                0x080001a8                BusFault_Handler
+                0x080001a8                USART1_IRQHandler
+                0x080001a8                SPI3_IRQHandler
+                0x080001a8                DMA1_Stream4_IRQHandler
+                0x080001a8                I2C1_ER_IRQHandler
+                0x080001a8                DMA1_Stream3_IRQHandler
+                0x080001ae                Reset_Handler
  *(.rodata)
-                0x080000bc                        . = ALIGN (0x4)
- *fill*         0x080000ba        0x2 
-                0x080000bc                        _etext = .
+                0x080001bc                        . = ALIGN (0x4)
+ *fill*         0x080001ba        0x2 
+                0x080001bc                        _etext = .
 
-.glue_7         0x080000bc        0x0
- .glue_7        0x080000bc        0x0 linker stubs
+.glue_7         0x080001bc        0x0
+ .glue_7        0x080001bc        0x0 linker stubs
 
-.glue_7t        0x080000bc        0x0
- .glue_7t       0x080000bc        0x0 linker stubs
+.glue_7t        0x080001bc        0x0
+ .glue_7t       0x080001bc        0x0 linker stubs
 
-.vfp11_veneer   0x080000bc        0x0
- .vfp11_veneer  0x080000bc        0x0 linker stubs
+.vfp11_veneer   0x080001bc        0x0
+ .vfp11_veneer  0x080001bc        0x0 linker stubs
 
-.v4_bx          0x080000bc        0x0
- .v4_bx         0x080000bc        0x0 linker stubs
+.v4_bx          0x080001bc        0x0
+ .v4_bx         0x080001bc        0x0 linker stubs
 
-.iplt           0x080000bc        0x0
- .iplt          0x080000bc        0x0 stm32f411_startup.o
+.iplt           0x080001bc        0x0
+ .iplt          0x080001bc        0x0 stm32f411_startup.o
 
-.rel.dyn        0x080000bc        0x0
- .rel.iplt      0x080000bc        0x0 stm32f411_startup.o
+.rel.dyn        0x080001bc        0x0
+ .rel.iplt      0x080001bc        0x0 stm32f411_startup.o
 
-.data           0x20000000        0x0 load address 0x080000bc
+.data           0x20000000        0x0 load address 0x080001bc
                 0x20000000                        . = ALIGN (0x4)
                 0x20000000                        _sdata = .
  *(.data)
@@ -122,10 +122,10 @@ LOAD stm32f411_startup.o
                 0x20000000                        . = ALIGN (0x4)
                 0x20000000                        _edata = .
 
-.igot.plt       0x20000000        0x0 load address 0x080000bc
+.igot.plt       0x20000000        0x0 load address 0x080001bc
  .igot.plt      0x20000000        0x0 stm32f411_startup.o
 
-.bss            0x20000000        0x0 load address 0x080000bc
+.bss            0x20000000        0x0 load address 0x080001bc
                 0x20000000                        . = ALIGN (0x4)
                 0x20000000                        _sbss = .
  *(.bss)
